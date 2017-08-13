@@ -1,1 +1,1 @@
-footer description
+footer description , i guess this only goes on the bottom ..
