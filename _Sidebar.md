@@ -1,1 +1,0 @@
-custom sidebar, text on the side fo wiki
