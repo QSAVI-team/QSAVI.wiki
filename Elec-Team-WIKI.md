@@ -1,1 +1,5 @@
-General Elec team progress infromation
+General Elec team progress information
+
+for the initial prototype 
+work required 
+potentiometer 
